@@ -1,7 +1,7 @@
-# L20 - Hemtentamen och kursavslut
+# L20 - Redovisning av hemtentamen 2 och kursavslut
 
 ## Dagordning
-* Genomgång av hemtentamen 2, samt tid att påbörja den.
+* Muntlig redovisning av hemtentamen 2.
 * Kursavslut.
 
 ---
@@ -20,18 +20,22 @@
 
 ## Instruktioner
 
-### Förberedelse
-* Läs igenom [hemtentamen](../../exams/exam2/home_exam2.md).
+### Innan lektionen
+* Lämna in [hemtentamen 2](../../exams/exam2/home_exam2.md) senast angiven deadline. Den delas ut
+  i början av januari, så ni har flera veckor på er att genomföra den.
+* Ha er kod redo att visa: testfallen ska gå igenom och rättningarna vara på plats.
 
 ### Under lektionen
-* Gå igenom kodbasen och uppgiftsbeskrivningen i helklass.
-* Påbörja arbetet på egen hand, och ställ frågor om något är oklart.
+* Redovisa hemtentamen 2 muntligt: visa er kod, och förklara varje testfall och varje rättning ni
+  har lämnat in.
 
 ---
 
 ## Notering
-Precis som med **Praktiskt prov 1** (se [L10](../L10/README.md)) är provet gemensamt med kursen
-Mjuk- och hårdvarutestning och genomförs i stället under L20 i den kursen.
+Precis som **Praktiskt prov 1** (se [L10](../L10/README.md)) är provet gemensamt med kursen
+Mjuk- och hårdvarutestning, och examineras under den här lektionen för båda kurserna. Kursen Mjuk-
+och hårdvarutestning har ingen egen lektion för provet, men betygssätter testuppgifterna (uppgift
+1, 2 och 4) separat.
 
 ---
 

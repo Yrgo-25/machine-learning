@@ -19,8 +19,8 @@ Material från föreläsningar:
 * [L16](./L16/README.md): Konvolutionella neurala nätverk (del V).
 * [L17](./L17/README.md): Projektarbete (del I).
 * [L18](./L18/README.md): Projektarbete (del II).
-* [L19](./L19/README.md): Förberedelse inför övningstentamen.
-* [L20](./L20/README.md): Övningstentamen: Implementering av CNN + tester i C++.
+* [L19](./L19/README.md): Förberedelse inför redovisningen av hemtentamen 2.
+* [L20](./L20/README.md): Redovisning av hemtentamen 2 och kursavslut.
 
 ---
 

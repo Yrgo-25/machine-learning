@@ -25,6 +25,10 @@ inför dem; själva uppgifterna genomförs på egen hand mellan lektionstillfäl
 Det första provet är utdelat; länken till provet finns i kursens Classroom. **L10** i kursen
 Mjuk- och hårdvarutestning är avsatt för att arbeta med provet och slutföra det.
 
+Det andra provet, [hemtentamen 2](./exam2/home_exam2.md), delas ut i början av januari och redovisas
+muntligt under **L20**. Ni har alltså flera veckor på er att genomföra
+det, parallellt med att konvolutionella neurala nätverk gås igenom i **L12–L16**.
+
 ---
 
 ## Övningstentor

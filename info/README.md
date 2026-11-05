@@ -27,8 +27,8 @@ Erik Pihl ([erik.axel.pihl@gmail.com](mailto:erik.axel.pihl@gmail.com))
 | 4 | - | L16 | Konvolutionella neurala nätverk (del V), arbete med **P03** |
 | 4 | - | L17 | Projektarbete, arbete med **P03** |
 | 4 | - | L18 | Projektarbete, arbete med **P03** |
-| 5 | - | L19 | Förberedelse inför övningstentamen |
-| 5 | - | L20 | Övningstentamen: Implementering av CNN + tester i C++ |
+| 5 | - | L19 | Förberedelse inför redovisningen av hemtentamen 2 |
+| 5 | - | L20 | Redovisning av hemtentamen 2 och kursavslut |
 
 **OBS!** Veckor för L11–L20 är preliminära och kan komma att justeras.
 
@@ -48,7 +48,9 @@ Erik Pihl ([erik.axel.pihl@gmail.com](mailto:erik.axel.pihl@gmail.com))
   Därefter redovisas det muntligt. Provet är utdelat; länken till provet finns i kursens Classroom.
 * **Praktiskt prov 2** ger upp till 2 poäng (**G** = 1p, **VG** = 2p). Provet är, precis som
   **Praktiskt prov 1**, gemensamt med kursen Mjuk- och hårdvarutestning, och genomförs på samma
-  sätt: en inlämningsuppgift på egen hand som därefter redovisas muntligt.
+  sätt: en inlämningsuppgift på egen hand som därefter redovisas muntligt. Provet
+  ([hemtentamen 2](../exams/exam2/home_exam2.md)) delas ut i början av januari och
+  redovisas under **L20**, så ni har flera veckor på er att genomföra det.
 
 ### Betygsnivåer
 Totalt 8 poäng:
