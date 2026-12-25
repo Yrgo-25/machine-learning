@@ -19,6 +19,8 @@
     * Ett system som klassificerar olika knappmönster eller sensordata och styr flera lysdioder.
     * Ett enkelt "smart hem"-scenario där nätverket avgör om en lampa ska tändas baserat på flera insignaler (knappar, timers, sensorer).
     * Ett musik- eller rytmrelaterat projekt där knapptryckningar tolkas och klassificeras.
+* Har ni ingen egen idé, välj ett litet CNN som bygger vidare på de lager ni själva implementerar i
+  **L14–L16** (se [Fas 2](../../projects/P03/README.md#fas-2--valfri-ml-algoritm)).
 
 ---
 

@@ -1,28 +1,15 @@
-# Hemtentamen 2 - Konvolutionella neurala nätverk och testning
+# Övningstentamen 2 - Konvolutionella neurala nätverk och testning
 
 ## Information
-Denna hemtentamen är gemensam för kurserna **Maskininlärning** och **Mjuk- och hårdvarutestning**:
-Varje uppgift är märkt med vilken kurs den examinerar samt med **G** eller **VG**; betyget sätts
-separat per kurs, se *Betygsättning* nedan.
+Det här är en **frivillig övning**. Den lämnas inte in, redovisas inte och påverkar inte betyget i
+någon av kurserna. Den övar det som gås igenom i **L12–L16** samt enhets- och komponenttestning från
+kursen **Mjuk- och hårdvarutestning**, i samma form som det praktiska provet. Den är särskilt
+användbar för den som bygger ett CNN i Fas 2 av **P03**.
 
-### Hjälpmedel
-* Kurslitteratur, egna anteckningar, föreläsningsmaterial samt internet.
-* AI-verktyg får användas. Koden ska dock skrivas manuellt, även om ni hämtar kodsnuttar från ett
-  AI-verktyg; skriv alltså in koden själva i stället för att klistra in den rakt av.
-* Ni ska kunna förklara varje testfall ni lämnar in samt varje rättning ni gör.
-
-### Betygsättning
-Betyget avgörs helt av vilka uppgifter ni genomför:
-
-| Kurs | **G** | **VG** |
-|---|---|---|
-| Maskininlärning | Uppgift 3 | Uppgift 3 och 5 |
-| Mjuk- och hårdvarutestning | Uppgift 1 och 2 | Uppgift 1, 2 och 4 |
-
-Ni väljer alltså själva nivå: gör G-uppgifterna för ett G, gör samtliga för ett VG. En uppgift
-räknas som genomförd när den är klar och fungerar, dvs. testfallen går igenom, rättningarna är på
-plats, och ni kan förklara dem vid redovisningen. Halvfärdiga uppgifter ger inget betyg; välj nivå
-och gör den klar.
+Gör så många av uppgifterna ni vill, enskilt eller i par. Uppgift 1–3 behandlar de enskilda lagren
+och görs med fördel först; uppgift 4–5 behandlar hela nätverket och är svårare. Det finns inget
+lösningsförslag, men testsviten och demoprogrammet visar när ni är klara, se
+[Självkontroll](#självkontroll).
 
 ---
 
@@ -110,7 +97,7 @@ Buggarna går bara att hitta om ni vet vad koden borde göra. Följande gäller 
 
 ## Uppgifter
 
-### **1.** Unit-tester för lagren: beräkningarna (Testning, G)
+### **1.** Unit-tester för lagren: beräkningarna
 Skriv testfall som kontrollerar att lagren räknar rätt, i katalogen [code/test](./code/test).
 Räkna ut det förväntade värdet i testet, och jämför med vad lagret gav:
 * **`Conv`:** `feedforward()` mot `bias()` plus kernelns bidrag, samt `backpropagate()` och
@@ -125,7 +112,7 @@ flera av felen.
 
 ---
 
-### **2.** Unit-tester för lagren: dimensionskontroller (Testning, G)
+### **2.** Unit-tester för lagren: dimensionskontroller
 Samtliga lager ska avvisa indata och gradienter av fel storlek och returnera `false`, och returnera
 `true` för rätt storlek. Exempeltesterna `Conv.FeedforwardChecksInputSize` samt
 `Flatten.FeedforwardChecksInputSize` visar mönstret. Skriv motsvarande testfall för `backpropagate()`
@@ -133,12 +120,12 @@ i samtliga tre lager.
 
 ---
 
-### **3.** Rätta buggarna i lagren (Maskininlärning, G)
+### **3.** Rätta buggarna i lagren
 Rätta de sex buggarna i lagren, så att testfallen från uppgift 1 och 2 går igenom.
 
 ---
 
-### **4.** Komponenttester för `Cnn` (Testning, VG)
+### **4.** Komponenttester för `Cnn`
 Skriv komponenttester för `ml::cnn::Cnn` med `factory::Stub`, så att testerna är oberoende av
 lagrens matematik. Jämför mot kontraktet i [cnn.h](./code/include/ml/cnn/cnn.h), och täck bland
 annat `train()` med ogiltiga argument samt `inputSize()` och `outputSize()`, även efter att ett
@@ -146,33 +133,20 @@ extra dense-lager har lagts till med `addDenseLayer()`.
 
 ---
 
-### **5.** Rätta buggarna i `Cnn` (Maskininlärning, VG)
+### **5.** Rätta buggarna i `Cnn`
 Rätta båda buggarna, så att testfallen från uppgift 4 går igenom.
 
 ---
 
-## Redovisning
-Lämna in:
-* Testfallen i [code/test](./code/test).
-* Den rättade koden i `conv.cpp`, `max_pool.cpp`, `flatten.cpp` samt `cnn.cpp`.
-
+## Självkontroll
 När samtliga åtta buggar är rättade ska testsviten gå igenom, och demoprogrammet ska träna utan
 felmeddelande och prediktera rätt mönster.
 
-### Muntlig genomgång
-Uppgiften redovisas därefter muntligt, cirka fem minuter per student. Ni visar er egen kod och går
-igenom den. Genomgången är ett villkor för betyg, inte en egen uppgift: betyget sätts på det ni
-lämnat in, men rapporteras först när ni har redovisat.
-
-Jag väljer ut någon eller några av buggarna, och ni får förklara:
-* Vad koden gjorde fel, och vad er rättning ändrar.
-* Vilket av era testfall som fångar buggen, och varför det gör det.
-* Varför ett testfall är uppställt som det är, exempelvis varför `ActFunc::None` används i `Conv`,
-  varför indatan är osymmetrisk, eller varför `Cnn` testas med stubbar i stället för riktiga lager.
-* Vad som händer om en av rättningarna tas bort och testsviten körs igen.
-
-AI-verktyg är tillåtna under arbetet, men koden ska vara skriven av er, och ni ska kunna redogöra
-för varje rad ni lämnar in. Den som inte kan förklara sin egen kod får komplettera och redovisa på
-nytt.
+Kan ni dessutom svara på följande har ni förstått övningen:
+* Vad gjorde koden fel i respektive bugg, och vad ändrar er rättning?
+* Vilket av era testfall fångar buggen, och varför gör det det?
+* Varför används `act_func::Type::None` i testerna av `Conv`, varför är indatan osymmetrisk, och
+  varför testas `Cnn` med stubbar i stället för riktiga lager?
+* Vad händer om en av rättningarna tas bort och testsviten körs igen?
 
 ---

@@ -25,12 +25,14 @@ Erik Pihl ([erik.axel.pihl@gmail.com](mailto:erik.axel.pihl@gmail.com))
 | 3 | - | L14 | Konvolutionella neurala nätverk (del III), arbete med **P03** |
 | 3 | - | L15 | Konvolutionella neurala nätverk (del IV), arbete med **P03** |
 | 4 | - | L16 | Konvolutionella neurala nätverk (del V), arbete med **P03** |
-| 4 | - | L17 | Projektarbete, arbete med **P03** |
-| 4 | - | L18 | Projektarbete, arbete med **P03** |
-| 5 | - | L19 | Förberedelse inför redovisningen av hemtentamen 2 |
-| 5 | - | L20 | Redovisning av hemtentamen 2 och kursavslut |
+| 4 | - | L17 | Projektarbete (del I): **P03** |
+| 4 | - | L18 | Projektarbete (del II): **P03** |
+| 5 | - | L19 | Projektarbete (del III): **P03** |
+| 5 | - | L20 | Projektarbete (del IV): **P03**, samt kursavslut |
 
-**OBS!** Veckor för L11–L20 är preliminära och kan komma att justeras.
+**OBS!** Veckor för L11–L20 är preliminära och kan komma att justeras. **P03** redovisas tillsammans
+med **P04** under **L20** i kursen
+[Mjuk- och hårdvarutestning](https://github.com/Yrgo-25/hwsw-test).
 
 ---
 
@@ -38,26 +40,25 @@ Erik Pihl ([erik.axel.pihl@gmail.com](mailto:erik.axel.pihl@gmail.com))
 
 ### Upplägg
 * Ett projekt (**P03**).
-* Två praktiska prov, genomförda som inlämningsuppgifter med muntlig redovisning.
+* Ett praktiskt prov, genomfört som en inlämningsuppgift med muntlig redovisning.
 
 ### Poängfördelning
 * **P03** ger upp till 4 poäng per student (**G** = 2p, **VG** = 4p), satta individuellt enligt
   kriterierna i [projektbeskrivningen](../projects/P03/README.md#bedömning).
-* **Praktiskt prov 1** ger upp till 2 poäng (**G** = 1p, **VG** = 2p). Provet är gemensamt med
+* **Praktiskt prov** ger upp till 2 poäng (**G** = 1p, **VG** = 2p). Provet är gemensamt med
   kursen Mjuk- och hårdvarutestning och genomförs på egen hand fram till angiven deadline.
   Därefter redovisas det muntligt. Provet är utdelat; länken till provet finns i kursens Classroom.
-* **Praktiskt prov 2** ger upp till 2 poäng (**G** = 1p, **VG** = 2p). Provet är, precis som
-  **Praktiskt prov 1**, gemensamt med kursen Mjuk- och hårdvarutestning, och genomförs på samma
-  sätt: en inlämningsuppgift på egen hand som därefter redovisas muntligt. Provet
-  ([hemtentamen 2](../exams/exam2/home_exam2.md)) delas ut i början av januari och
-  redovisas under **L20**, så ni har flera veckor på er att genomföra det.
+
+Konvolutionella neurala nätverk (**L12–L16**) ingår inte i provet.
+[Övningstentamen 2](../exams/exam2/practice_exam2.md) är en frivillig övning på området.
 
 ### Betygsnivåer
-Totalt 8 poäng:
-* 4 <= **G** < 6 poäng
-* 6 <= **VG** <= 8 poäng
+Totalt 6 poäng:
+* 3 <= **G** < 5 poäng
+* 5 <= **VG** <= 6 poäng
 
-För godkänt ska samtliga examinerande moment vara godkända.
+För godkänt ska samtliga examinerande moment vara godkända. Ett **VG** i kursen kräver alltså **VG** på
+**P03** och minst **G** på provet.
 
 ---
 

@@ -1,7 +1,7 @@
 # L10 - Övningstentamen
 
 ## Dagordning
-* Genomförande av övningstentamen inför det första praktiska provet.
+* Genomförande av övningstentamen inför det praktiska provet.
 
 ---
 

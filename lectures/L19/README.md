@@ -1,35 +1,30 @@
-# L19 - Förberedelse inför redovisningen av hemtentamen 2
+# L19 - Projektarbete (del III)
 
 ## Dagordning
-* Genomgång av centrala begrepp och exempeluppgifter inför redovisningen av hemtentamen 2.
-* Möjlighet att ställa frågor om sådant som känns oklart.
+* Arbete med **P03**, med fokus på enhetstester för ML-algoritmerna.
 
 ---
 
 ## Mål med lektionen
-* Känna sig förberedd inför redovisningen av hemtentamen 2 i L20.
-* Ha fått svar på eventuella frågetecken kring kursens innehåll.
-
----
-
-## Förutsättningar
-* Förståelse för konvolutionella neurala nätverk (**L12-L16**).
+* Ha enhetstester för den ML-algoritm ni valt i Fas 2, och gärna även för `ml::lin_reg::Adaptive`
+  från Fas 1. Testerna räknas även in i **P04** i kursen Mjuk- och hårdvarutestning.
 
 ---
 
 ## Instruktioner
-* Repetera gärna [föreläsningsmaterialet](../README.md) för L12-L16 samt tidigare lektioners bilagor.
-* Ställ frågor om sådant som känns oklart inför redovisningen av hemtentamen 2.
+* Se avsnittet [Enhetstester](../../projects/P03/README.md#enhetstester) i uppgiftsbeskrivningen av
+  **P03**.
+* Vill ni öva på att testa konvolutionella lager finns
+  [övningstentamen 2](../../exams/exam2/practice_exam2.md), en frivillig övning.
 
 ---
 
 ## Utvärdering
-* Känner ni er redo att redovisa hemtentamen 2?
-* Finns det några kvarstående frågetecken kring kursens innehåll?
+* Vad verifierar era enhetstester, och blir de röda om implementationen går sönder?
 
 ---
 
 ## Nästa lektion
-* Redovisning av hemtentamen 2 och kursavslut.
+* Projektarbete (del IV) och kursavslut.
 
 ---

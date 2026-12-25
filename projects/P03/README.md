@@ -17,7 +17,7 @@ Projektet genomförs i två faser:
 * **Fas 1 – Adaptiv linjär regressionsmodell.** Här integreras en fullständig, adaptiv regressionsmodell i er inbyggda systemkodbas. Denna modell används sedan för att skapa en smart temperatursensor.
 * **Fas 2 – Valfri ML-algoritm.** När ni har gått igenom neurala nätverk (L05–L10) väljer ni själva en ytterligare ML-algoritm (t.ex. ANN, CNN eller annan) och löser en egenvald uppgift med den.
 
-Fas 1 påbörjas under L03, direkt efter att linjär regression introducerats i L01–L02. Vid behov kan arbetet med Fas 1 fortsätta in i L05–L10, under avsatt lektionstid och eget arbete. Fas 2 påbörjas när neurala nätverk har gåtts igenom, tidigast efter L05 och senast efter L10.
+Fas 1 påbörjas under L03, direkt efter att linjär regression introducerats i L01–L02. Vid behov kan arbetet med Fas 1 fortsätta in i L05–L10, under avsatt lektionstid och eget arbete. Fas 2 påbörjas när neurala nätverk har gåtts igenom, tidigast efter L05 och senast i samband med L11. **L17–L20** är avsatta för projektarbete, och projektet redovisas därefter tillsammans med **P04** (se [Redovisning](#redovisning)).
 
 Kraven i Fas 1 och Fas 2 nedan beskriver vad gruppens gemensamma kodbas ska innehålla. Det är
 alltså ett gemensamt golv som gör att var och en av er har något konkret att bidra till och visa
@@ -80,6 +80,8 @@ Träningen ska ske direkt vid systemstart, innan initiering av omgivande hårdva
 Varje grupp väljer själva en ytterligare ML-algoritm (t.ex. ett artificiellt neuralt nätverk, ett konvolutionellt neuralt nätverk, eller något annat ni motiverar) samt en egen uppgift och ett eget dataset att lösa/träna på. Uppgiften behöver inte vara kopplad till det inbyggda systemet eller temperatursensorn – välj något ni tycker är intressant och rimligt att hinna med.
 
 Stäm av vald algoritm, uppgift och dataset med läraren innan ni börjar implementera, så att omfattningen blir rimlig.
+
+**Förslag för grupper utan egen idé:** ett litet CNN som klassificerar enkla bilder, uppbyggt av de conv-, maxpooling- och flatten-lager ni själva implementerar i **L14–L16** tillsammans med ert dense-lager. Använd gärna [cnn_demo](../../lectures/L13/cnn_demo) för att förstå hur lagren hänger ihop, men lämna inte in dess kod som er egen; välj även ett eget dataset.
 
 ### Krav
 * Algoritmen ska implementeras för hand av gruppen (se [Användning av AI-verktyg](#användning-av-ai-verktyg)) – inte via ett färdigt ML-bibliotek som gör själva inlärningen/predikteringen åt er.
@@ -152,11 +154,14 @@ mot kursens VG-inriktning för momentet:
 ---
 
 ## Redovisning
-Projektet redovisas för lärare under lektionstid:
+Projektet redovisas under **L20** i kursen Mjuk- och hårdvarutestning, i samma pass som
+[P04](https://github.com/Yrgo-25/hwsw-test/blob/main/projects/P04/README.md#redovisning). Betygen sätts separat för de två projekten.
+Redovisningen av **P03** omfattar:
 * Gemensam demo i hårdvara på ESP32-S3 av Fas 1.
 * Gemensam demo av Fas 2, på målhårdvara eller värddator beroende på uppgiftens natur.
 * Var och en av er ska individuellt kunna förklara sin egen del av implementationen och sina egna
   designbeslut, samt visa och gå igenom sina egna enhetstester – se [Bedömning](#bedömning).
+  Räkna med individuella frågor.
 
 ---
 

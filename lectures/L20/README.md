@@ -1,45 +1,33 @@
-# L20 - Redovisning av hemtentamen 2 och kursavslut
+# L20 - Projektarbete (del IV) och kursavslut
 
 ## Dagordning
-* Muntlig redovisning av hemtentamen 2.
+* Färdigställande av **P03**.
 * Kursavslut.
 
 ---
 
 ## Mål med lektionen
-* Visa praktisk förståelse för konvolutionella neurala nätverk (kernels, padding, pooling-lager
-  med mera).
-* Kunna hitta fel i en färdig CNN-implementation med hjälp av enhets- och komponenttester.
-
----
-
-## Förutsättningar
-* Förståelse för konvolutionella neurala nätverk (**L12-L16**).
+* Ha en i det närmaste färdig version av **P03**, inklusive tester och bidragsrapport.
+* Kunna förklara sin egen del av implementationen.
 
 ---
 
 ## Instruktioner
-
-### Innan lektionen
-* Lämna in [hemtentamen 2](../../exams/exam2/home_exam2.md) senast angiven deadline. Den delas ut
-  i början av januari, så ni har flera veckor på er att genomföra den.
-* Ha er kod redo att visa: testfallen ska gå igenom och rättningarna vara på plats.
-
-### Under lektionen
-* Redovisa hemtentamen 2 muntligt: visa er kod, och förklara varje testfall och varje rättning ni
-  har lämnat in.
+* Stäm av mot kraven i uppgiftsbeskrivningen av [P03](../../projects/P03/README.md): vad saknas, och
+  vem tar vad?
+* Skriv klart bidragsrapporten `p03_report.md`, inklusive utvärderingsfrågorna.
+* Öva på redovisningen i gruppen: låt var och en förklara sin egen kod för de övriga.
 
 ---
 
 ## Notering
-Precis som **Praktiskt prov 1** (se [L10](../L10/README.md)) är provet gemensamt med kursen
-Mjuk- och hårdvarutestning, och examineras under den här lektionen för båda kurserna. Kursen Mjuk-
-och hårdvarutestning har ingen egen lektion för provet, men betygssätter testuppgifterna (uppgift
-1, 2 och 4) separat.
+**P03** redovisas och lämnas in tillsammans med **P04** under **L20** i kursen Mjuk- och
+hårdvarutestning, inte under den här lektionen. Se [Redovisning](../../projects/P03/README.md#redovisning).
 
 ---
 
 ## Utvärdering
+* Vad återstår innan **P03** kan redovisas och lämnas in?
 * Reflektera gärna över kursen:
     * Vad har ni lärt er?
     * Något som var anmärkningsvärt bra/mindre bra?
@@ -48,6 +36,6 @@ och hårdvarutestning har ingen egen lektion för provet, men betygssätter test
 ---
 
 ## Nästa lektion
-* Inga fler lektioner, tack för denna kurs!
+* Inga fler lektioner i den här kursen. Vi ses på den gemensamma redovisningen!
 
 ---

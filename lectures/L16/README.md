@@ -33,6 +33,12 @@ Testkör programmet via kommandot `python3 flatten_demo.py` i terminalen i motsv
 
 ---
 
+## Fördjupning (frivillig)
+* [Övningstentamen 2](../../exams/exam2/practice_exam2.md): hitta och rätta planterade buggar i ett
+  komplett CNN med hjälp av enhets- och komponenttester.
+
+---
+
 ## Nästa lektion
 * Arbete med **P03**.
 

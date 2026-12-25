@@ -28,7 +28,7 @@ Efter genomförd kurs ska studenten kunna:
 
 ```text
 ci/          Skript för kodformattering och kompilering
-exams/       Tentameninformation och övningstentamen
+exams/       Information om det praktiska provet samt övningstentor
 info/        Kursinformation, schema och examination
 lectures/    Föreläsningar, litteratur och övningsuppgifter
 libs/        Delade C++-bibliotek (t.ex. testramverket yrgo::test), som git-submoduler

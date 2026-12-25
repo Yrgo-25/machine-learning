@@ -1,27 +1,29 @@
 # L18 - Projektarbete (del II)
 
 ## Dagordning
-* Fortsatt/slutförande arbete med **P03**.
+* Arbete med **P03**, med fokus på Fas 2.
 
 ---
 
 ## Mål med lektionen
-* Ha slutfört, redovisat samt lämnat in **P03**.
+* Ha en fungerande implementation av den ML-algoritm ni valt i Fas 2, som går att träna och
+  prediktera med.
 
 ---
 
 ## Instruktioner
 * Se uppgiftsbeskrivningen av **P03** [här](../../projects/P03/README.md) vid behov.
+* Använd lektionstiden för att ställa frågor och be om granskning av era pull requests.
 
 ---
 
 ## Utvärdering
-* Är **P03** redovisat och inlämnat enligt kraven i uppgiftsbeskrivningen?
-* Vad är ni mest nöjda med i ert projekt, och vad hade ni gjort annorlunda om ni fick börja om?
+* Hur vet ni att beräkningarna i er implementation är korrekta?
+* Vad återstår innan Fas 2 är klar?
 
 ---
 
 ## Nästa lektion
-* Förberedelse inför övningstentamen.
+* Projektarbete (del III).
 
 ---
